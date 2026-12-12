@@ -1,0 +1,8 @@
+{
+  "name": "Rowan Vance — 16-Bit Game Developer Portfolio",
+  "description": "Interactive 16-bit RPG portfolio featuring an explorable overworld map, project inventory, resume quest log, skill tree, and ambient chiptune music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
